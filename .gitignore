@@ -1,0 +1,36 @@
+# Environment and secrets
+.env
+*.env
+credentials/
+*.json
+
+# Node modules and dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+
+# Docker volumes and data
+metabase/metabase_db_data/
+postgres-data/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
